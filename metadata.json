@@ -1,0 +1,8 @@
+{
+  "name": "JK-Rev-AI: Vintage AUTO Performance Marketing Suite",
+  "description": "An AI-powered digital marketing platform tailored for the vintage high-performance automobile industry, featuring customer segmentation, personalized content generation, and automated campaign planning.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
